@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>mikelikesbikes.com</title>
+  <link rel="stylesheet" href="/stylesheets/reset.css" media="all">
+  <link rel="stylesheet" href="/stylesheets/homepage.css" media="all">
+  <link rel="stylesheet" href="/stylesheets/print.css" media="print">
+</head>
+<body>
+  <div id="container">
+    {% include navigation.html %}
+
+    <div id="mike_busch" class="vcard">
+      <div id="wrap">
+        {% if page.hide_header %}<div class="hidden">{% endif %}
+        <h1>Hi... I'm <a class="fn url" href="https://mikelikesbikes.com">Mike Busch</a>!</h1>
+        <h2 class="note">
+          I'm a <em>software engineer and educator</em> in <span class="adr"><span class="locality">Columbus</span>, <span class="region">Ohio</span></span>. Here's a little bit more about me.
+        </h2>
+        {% if page.hide_header %}</div>{% endif %}
+
+        {{ content }}
+
+      </div>
+    </div>
+
+    <div id="shadow_fix"></div>
+
+    <div id="footer">
+      &copy; <a href="https://mikelikesbikes.com/">mikelikesbikes.com</a> {{ site.time | date: "%Y" }}. Proudly hosted on <a href="https://heroku.com/">Heroku</a>.
+    </div>
+  </div>
+</body>
+</html>

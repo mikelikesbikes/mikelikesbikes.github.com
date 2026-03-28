@@ -1,6 +1,7 @@
 ---
-layout: blog
+layout: default
 nav: blog
+hide_header: true
 ---
 
 ## Remembering Jim
