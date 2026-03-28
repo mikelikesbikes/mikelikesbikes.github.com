@@ -1,0 +1,14 @@
+---
+layout: null
+---
+{% assign c = site.data.contact -%}
+BEGIN:VCARD
+VERSION:3.0
+N:{{ c.last_name }};{{ c.first_name }};;;
+FN:{{ c.full_name }}
+URL:{{ c.url }}
+EMAIL;TYPE=INTERNET:{{ c.email }}
+TEL;TYPE=VOICE:{{ c.phone }}
+ADR;TYPE=HOME:;;{{ c.address.city }};{{ c.address.state }};;;
+NOTE:{{ c.note | capitalize }}
+END:VCARD

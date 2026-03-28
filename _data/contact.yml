@@ -1,0 +1,23 @@
+first_name: Mike
+last_name: Busch
+full_name: Mike Busch
+url: https://mikelikesbikes.com
+note: Software Engineering Leader and Educator
+
+address:
+  city: Columbus
+  state: Ohio
+
+email: busch.michael@gmail.com
+phone: "(614) 506-3327"
+
+social:
+  twitter:
+    url: http://twitter.com/mikelikesbikes
+    title: I tweet frequently.
+  linkedin:
+    url: http://www.linkedin.com/in/michaelbusch
+    title: I network with peers.
+  github:
+    url: http://github.com/mikelikesbikes
+    title: I code in public.

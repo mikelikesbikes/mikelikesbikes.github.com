@@ -14,9 +14,9 @@
     <div id="mike_busch" class="vcard">
       <div id="wrap">
         {% if page.hide_header %}<div class="hidden">{% endif %}
-        <h1>Hi... I'm <a class="fn url" href="https://mikelikesbikes.com">Mike Busch</a>!</h1>
+        <h1>Hi... I'm <a class="fn url" href="{{ site.data.contact.url }}">{{ site.data.contact.full_name }}</a>!</h1>
         <h2 class="note">
-          I'm a <em>software engineer and educator</em> in <span class="adr"><span class="locality">Columbus</span>, <span class="region">Ohio</span></span>. Here's a little bit more about me.
+          I'm a <em>{{ site.data.contact.note }}</em> in <span class="adr"><span class="locality">{{ site.data.contact.address.city }}</span>, <span class="region">{{ site.data.contact.address.state }}</span></span>. Here's a little bit more about me.
         </h2>
         {% if page.hide_header %}</div>{% endif %}
 
